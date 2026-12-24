@@ -101,7 +101,7 @@
     "@changesets/cli": "^3.0.3",
     "@cloudflare/workers-types": "^5.20261110.1",
     "@types/node": "^26.6.6",
-    "hono": "^4.13.18",
+    "hono": "^4.13.26",
     "mongoose": "^9.12.2",
     "prettier": "^3.10.0",
     "prettier-plugin-svelte": "^4.1.1",
